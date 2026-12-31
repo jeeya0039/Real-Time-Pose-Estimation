@@ -253,7 +253,28 @@ Raw landmark coordinates provide positional information, but joint angles provid
               v
        Real-Time Output Display
 ```
+## Technical Challenges
 
+### Cross-platform deployment (Windows → mobile)
+Development was done on Windows, but iOS builds require Xcode on macOS.
+With no Mac available, testing moved to an Android device, which can be
+built and deployed entirely from Windows. This allowed work on AR tracking
+to continue.
+
+### Slow build times
+Full builds (code compilation, asset linking, packaging) were slow on older
+hardware. Incremental builds, which recompile only changed code, shortened
+the iteration cycle.
+
+### Marker-to-object mapping regression
+**Symptom:** After code changes, scanning the marker no longer rendered the
+3D card. The app displayed `Reference Image Library.asset` instead.
+
+**Likely cause:** The link between the tracked image and its 3D object was
+overwritten while modifying the reference image library.
+
+**Fix:** Traced recent changes, reassigned the marker to the card object, and
+re-tested to confirm the assignment persisted.
 ## Applications
 
 The pose estimation pipeline can serve as a foundation for several computer vision applications:
