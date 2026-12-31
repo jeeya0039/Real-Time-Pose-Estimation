@@ -1,3 +1,4 @@
+<img width="1920" height="1020" alt="spider_image2" src="https://github.com/user-attachments/assets/e063c074-31e3-4b5f-ab9d-71ef83451294" />
 # Human Pose Estimation
  
 Real-time human pose estimation from a webcam using Python, OpenCV and MediaPipe Pose (BlazePose). The app detects 33 body landmarks, draws the skeleton and calculates joint angles.
@@ -22,7 +23,8 @@ Real-time human pose estimation from a webcam using Python, OpenCV and MediaPipe
 3. MediaPipe Pose predicts the landmarks.
 4. If a pose is detected, landmarks and connections are drawn.
 5. Joint angles are calculated and the frame is displayed.
- 
+ <img width="1920" height="1020" alt="spider_image2" src="https://github.com/user-attachments/assets/5d335b64-952f-4107-a22f-74680d50419c" />
+
 ### Joint Angles
  
 For points A, B and C, with the joint at B (for example shoulder, elbow, wrist):
