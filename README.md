@@ -1,6 +1,6 @@
 # Human Pose Estimation
  
-Real-time human pose estimation from a webcam using Python, OpenCV and MediaPipe Pose (BlazePose). The app detects 33 body landmarks, draws the skeleton and calculates joint angles.
+Real-time human pose estimation from a webcam using **Python, OpenCV and MediaPipe Pose (BlazePose)**. The app detects **33** body landmarks, draws the skeleton and calculates joint angles.
  
 ## Features
  
